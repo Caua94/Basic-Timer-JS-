@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap');
+:root {
+  --primary-color: rgb(0, 0, 0);
+  --primary-color-darker: rgb(175, 5, 14);
+  --second-color: rgb(255, 255, 255);
+}
+
+* {
+  box-sizing: border-box;
+  outline: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: rgb(255, 255, 255);
+  font-family: 'Open sans', sans-serif;
+  font-size: 1.3em;
+  line-height: 1.5em;
+}
+
+.container {
+  width: 640px;
+  height: 300px;
+  margin: 200px auto;
+  background: var(--primary-color);
+  border-radius: 10px;
+  display: flex; /* Makes the container a flexbox */
+  flex-direction: column; /* Stacks items vertically */
+  align-items: center; /* Centers items horizontally on the cross axis */
+  justify-content: center; /* Centers items vertically on the main axis */
+}
+
+.whiteContainer{
+  border-radius: 10px;
+  width: 500px;
+  height: 200px;
+  margin: 200px auto;
+  background: var(--second-color);
+  display: flex; /* Makes the container a flexbox */
+  flex-direction: column; /* Stacks items vertically */
+  align-items: center; /* Centers items horizontally on the cross axis */
+  justify-content: center; /* Centers items vertically on the main axis */
+
+
+}
+
+form input, form label, form button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+form input {
+  font-size: 24px;
+  height: 50px;
+  padding: 0 20px;
+}
+
+form input:focus {
+  outline: 1px solid var(--primary-color);
+}
+
+form button {
+  border: none;
+  background: var(--primary-color);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  height: 50px;
+  cursor: pointer;
+  margin-top: 30px;
+  
+}
+
+form button:hover {
+  background: var(--primary-color-darker);
+}
+.relogio {
+  font-size: 3em;
+}
+
+.pausado {
+  color: red;
+}
